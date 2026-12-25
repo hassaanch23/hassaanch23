@@ -21,7 +21,7 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 I look for correctness bugs that fail silently: code that returns the wrong answer without raising an error.
 
-**19 pull requests merged, out of 81 opened across 47 repositories.** Last counted on 25 December 2026.
+**19 pull requests merged, out of 84 opened across 50 repositories.** Last counted on 25 December 2026.
 
 ### Merged
 
@@ -47,7 +47,7 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 
 ### In review
 
-42 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/pull/1532), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
+45 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [BoTorch](https://github.com/meta-pytorch/botorch/pull/3638), [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk/pull/6694), [BrowserGym](https://github.com/ServiceNow/BrowserGym/pull/454), [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/pull/1532), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
 
 ---
 
