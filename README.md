@@ -21,7 +21,7 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 I look for correctness bugs that fail silently: code that returns the wrong answer without raising an error.
 
-**24 pull requests merged, out of 107 opened across 67 repositories.** Last counted on 27 December 2026.
+**24 pull requests merged, out of 108 opened across 67 repositories.** Last counted on 27 December 2026.
 
 ### Merged
 
@@ -32,7 +32,7 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 | **Langfuse** | [#15209](https://github.com/langfuse/langfuse/pull/15209) | Wrong numbers in score dashboards: histograms disagreed with NumPy on 916 of 1,200 random datasets, and pivot table totals averaged averages |
 | **DeepEval** | [#2916](https://github.com/confident-ai/deepeval/pull/2916) · [#2849](https://github.com/confident-ai/deepeval/pull/2849) | Silent mis-scoring in the MathQA, DROP and BigBenchHard benchmarks, and a crash on documents with no chunks |
 | **PettingZoo** | [#1633](https://github.com/Farama-Foundation/PettingZoo/pull/1633) | Agents in a multi-agent environment got kill rewards a step late, or never if the episode ended |
-| **lmms-eval** | [#2021](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2021) | Running several benchmarks in batches could show the model an image from another benchmark |
+| **lmms-eval** | [#2021](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2021) | Running several tasks in batches could show the model an image from another task |
 | **Minari** | [#443](https://github.com/Farama-Foundation/Minari/pull/443) | Some episodes could not be saved to Arrow or Parquet because of their number type |
 | **ViZDoom** | [#808](https://github.com/Farama-Foundation/ViZDoom/pull/808) | Gymnasium example scripts and a guide that crashed as written |
 | **Future AGI** | [#1624](https://github.com/future-agi/future-agi/pull/1624) · [#1641](https://github.com/future-agi/future-agi/pull/1641) | Spearman correlation with tied inputs, and average precision that could exceed 1.0 |
@@ -52,7 +52,7 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 
 ### In review
 
-62 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [BoTorch](https://github.com/meta-pytorch/botorch/pull/3638), [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk/pull/6694), [BrowserGym](https://github.com/ServiceNow/BrowserGym/pull/454), [LeRobot](https://github.com/huggingface/lerobot/pull/5874), [Newton](https://github.com/newton-physics/newton/pull/6261), [RAGFlow](https://github.com/infiniflow/ragflow/pull/24252), [Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2832), [Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5039), [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/pull/1532), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
+63 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [BoTorch](https://github.com/meta-pytorch/botorch/pull/3638), [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk/pull/6694), [BrowserGym](https://github.com/ServiceNow/BrowserGym/pull/454), [LeRobot](https://github.com/huggingface/lerobot/pull/5874), [Newton](https://github.com/newton-physics/newton/pull/6261), [RAGFlow](https://github.com/infiniflow/ragflow/pull/24252), [Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2832), [Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5039), [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/pull/1532), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
 
 ---
 
