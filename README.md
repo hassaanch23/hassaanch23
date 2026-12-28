@@ -10,8 +10,6 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 ## Currently
 
-- **AI & Full Stack Engineer @ Spotter** (US, remote): Django, DRF and PostgreSQL features with React and TypeScript frontends for a transportation management platform
-- **AI & Full Stack Engineer (Contract) @ Atlast** (Barcelona, remote): an agentic AI recruiter platform
 - **iOS Developer @ Keysha** (remote): Swift and SwiftUI on a voice assistant for people with ADHD
 - **Founder of [Zumeal](https://zumeal.app)**: an AI calorie tracker for iPhone and Android, coming soon
 
@@ -142,8 +140,7 @@ More on the [portfolio](https://imhassaan04.vercel.app/#/work).
 
 | Role | Company | Period |
 |---|---|---|
-| AI & Full Stack Engineer | Spotter (US, remote) | Oct 2026 to present |
-| AI & Full Stack Engineer (Contract) | Atlast (Barcelona, remote) | Aug 2026 to present |
+| AI & Full Stack Engineer (Contract) | Atlast (Barcelona, remote) | Aug 2026 to Dec 2026 |
 | iOS Developer | Keysha (remote) | Aug 2026 to present |
 | AI Research Engineer, RL (Contract) | Tensium (London, remote) | Jun 2026 to Oct 2026 |
 | Software Engineer (Contract) | AfterQuery Experts (remote) | May 2026 to Sep 2026 |
