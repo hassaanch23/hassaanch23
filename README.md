@@ -2,7 +2,7 @@
 
 ### AI & Full Stack Engineer
 
-I build LLM agents, reinforcement learning environments for frontier models, and full stack products end to end. I also contribute upstream to the AI evaluation, RL and data infrastructure projects I depend on.
+I build LLM agents, reinforcement learning environments for frontier models, and full stack products end to end. I also contribute upstream to projects in machine learning, computer vision, speech, RL, AI evaluation and data infrastructure, including Ultralytics YOLO, XGBoost, FunASR and Apache DataFusion.
 
 ![Profile views](https://komarev.com/ghpvc/?username=hassaanch23&color=blueviolet&style=flat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/imhassaan04) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=flat&logo=vercel)](https://imhassaan04.vercel.app)
 
