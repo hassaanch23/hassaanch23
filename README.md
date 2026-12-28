@@ -166,6 +166,6 @@ More on the [portfolio](https://imhassaan04.vercel.app/#/work).
 - **Portfolio:** https://imhassaan04.vercel.app
 - **LinkedIn:** https://linkedin.com/in/imhassaan04
 - **GitHub:** https://github.com/hassaanch23
-- **Email:** imhassaan04@gmail.com
+- **Email:** hassaan.devv@gmail.com
 
 Open to freelance and contract work in AI, backend and full stack development.
