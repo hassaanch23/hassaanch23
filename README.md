@@ -8,13 +8,6 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 ---
 
-## Currently
-
-- **iOS Developer @ Keysha** (remote): Swift and SwiftUI on a voice assistant for people with ADHD
-- **Founder of [Zumeal](https://zumeal.app)**: an AI calorie tracker for iPhone and Android, coming soon
-
----
-
 ## Open Source Contributions
 
 I look for correctness bugs that fail silently: code that returns the wrong answer without raising an error.
@@ -81,7 +74,6 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Zumeal](https://zumeal.app)** (coming soon) | Turns a photo of a meal into an estimate of calories and macros that you check, edit and log | Expo, TypeScript, Supabase, Claude vision |
 | **[ELD Trip Planner](https://github.com/hassaanch23/eld-trip-planner)** ([live](https://eld-trip-planner-red.vercel.app)) | Plans a truck trip under US Hours of Service rules and fills in the driver's daily logs, checked by an independent verifier | Django REST Framework, React, TypeScript |
 | **[Fuel Route Optimizer](https://github.com/hassaanch23/fuel-route-optimizer)** | Finds the cheapest places to refuel along a US truck route with one routing call | Django REST Framework, OSRM, Leaflet |
 | **[RentGuard](https://github.com/hassaanch23/rentguard)** | Screens car rental requests with a rules engine and an LLM, explains the risk and drafts the reply | React, Node.js, MongoDB, Llama 3.3 |
@@ -141,7 +133,7 @@ More on the [portfolio](https://imhassaan04.vercel.app/#/work).
 | Role | Company | Period |
 |---|---|---|
 | AI & Full Stack Engineer (Contract) | Atlast (Barcelona, remote) | Aug 2026 to Dec 2026 |
-| iOS Developer | Keysha (remote) | Aug 2026 to present |
+| iOS Developer | Keysha (remote) | Aug 2026 to Dec 2026 |
 | AI Research Engineer, RL (Contract) | Tensium (London, remote) | Jun 2026 to Oct 2026 |
 | Software Engineer (Contract) | AfterQuery Experts (remote) | May 2026 to Sep 2026 |
 | AI / Backend Developer | Techfy (remote) | Jul 2025 to Jun 2026 |
