@@ -12,7 +12,7 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 I look for correctness bugs that fail silently: code that returns the wrong answer without raising an error.
 
-**67 pull requests merged, out of 206 opened across 133 repositories.** Last counted on 28 December 2026.
+**93 pull requests merged, out of 209 opened across 134 repositories.** Last counted on 2 January 2027.
 
 ### Merged
 
@@ -20,29 +20,50 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 |---|---|---|
 | **Apache DataFusion** | [#25654](https://github.com/apache/datafusion/pull/25654) · [#25400](https://github.com/apache/datafusion/pull/25400) · [#25402](https://github.com/apache/datafusion/pull/25402) | Row count estimates that counted only one partition, repeated sort keys in ordered aggregates, and `min(v ORDER BY k)` failing in grouped queries |
 | **Apache Arrow (Rust)** | [#11144](https://github.com/apache/arrow-rs/pull/11144) | Memory safety in the Parquet reader: strings could be built from bytes that are not valid UTF-8 |
+| **GreptimeDB** | [#10619](https://github.com/GreptimeTeam/greptimedb/pull/10619) | Importing a CSV file without a header row reported success but loaded nothing |
+| **Prefect** | [#24645](https://github.com/PrefectHQ/prefect/pull/24645) | Unrelated transactions that shared one file lock, so nested ones never finished |
 | **Langfuse** | [#15209](https://github.com/langfuse/langfuse/pull/15209) | Wrong numbers in score dashboards: histograms disagreed with NumPy on 916 of 1,200 random datasets, and pivot table totals averaged averages |
 | **DeepEval** | [#2916](https://github.com/confident-ai/deepeval/pull/2916) · [#2849](https://github.com/confident-ai/deepeval/pull/2849) | Silent mis-scoring in the MathQA, DROP and BigBenchHard benchmarks, and a crash on documents with no chunks |
+| **EuroEval** | [#2524](https://github.com/EuroEval/EuroEval/pull/2524) | One answer with a long run of spaces could stall the math scoring for a minute |
+| **agentic_security** | [#790](https://github.com/msoedov/agentic_security/pull/790) | One dataset made safe models look like they failed half of the attacks |
 | **Ultralytics YOLO** | [#28022](https://github.com/ultralytics/ultralytics/pull/28022) · [#28009](https://github.com/ultralytics/ultralytics/pull/28009) | Parking zones saved off the clicked position, and images with uppercase extensions skipped when converting a folder |
 | **YOLOv5** | [#13945](https://github.com/ultralytics/yolov5/pull/13945) | Running on a list of images saved no annotated results, without a warning |
 | **XGBoost** | [#13042](https://github.com/dmlc/xgboost/pull/13042) | When one callback stopped the training, the callbacks after it were skipped, so the last checkpoint could be missing |
 | **Ludwig** | [#4316](https://github.com/ludwig-ai/ludwig/pull/4316) · [#4314](https://github.com/ludwig-ai/ludwig/pull/4314) · [#4313](https://github.com/ludwig-ai/ludwig/pull/4313) · [#4308](https://github.com/ludwig-ai/ludwig/pull/4308) | Categories and yes/no labels read wrongly, training rows lost when balancing classes, and output limits applied in the wrong units |
-| **RecBole** | [#2247](https://github.com/RUCAIBox/RecBole/pull/2247) | A recommendation model trained on the wrong loss |
+| **RecBole** | [#2253](https://github.com/RUCAIBox/RecBole/pull/2253) · [#2251](https://github.com/RUCAIBox/RecBole/pull/2251) · [#2247](https://github.com/RUCAIBox/RecBole/pull/2247) | One recommendation model trained on the wrong loss, and two whose results were measured wrongly |
 | **PyPOTS** | [#1044](https://github.com/WenjieDu/PyPOTS/pull/1044) · [#1041](https://github.com/WenjieDu/PyPOTS/pull/1041) | A forecasting model that needed the future values it should predict, and a clustering model that could stop training too early |
+| **FLAML (Microsoft)** | [#1753](https://github.com/microsoft/FLAML/pull/1753) | Tuning that crashed when a nested search space was used with a BlendSearch object |
+| **Braindecode** | [#2034](https://github.com/braindecode/braindecode/pull/2034) | Cutting brain recordings into windows could mix overlapping trials together |
 | **FunASR** | [#4328](https://github.com/modelscope/FunASR/pull/4328) · [#4325](https://github.com/modelscope/FunASR/pull/4325) · [#4322](https://github.com/modelscope/FunASR/pull/4322) · [#4320](https://github.com/modelscope/FunASR/pull/4320) · [#4319](https://github.com/modelscope/FunASR/pull/4319) · [#4316](https://github.com/modelscope/FunASR/pull/4316) · [#4314](https://github.com/modelscope/FunASR/pull/4314) · [#4311](https://github.com/modelscope/FunASR/pull/4311) | Speech recognition: wrong word timestamps, ignored sample rates, lost results, and training data repeated after a resume |
 | **SenseVoice** | [#446](https://github.com/QwenAudio/SenseVoice/pull/446) · [#441](https://github.com/QwenAudio/SenseVoice/pull/441) | Wrong or empty transcripts with 16-bit model files, and a web page that joined words and crashed on music |
 | **Fun-ASR** | [#245](https://github.com/QwenAudio/Fun-ASR/pull/245) | Exported captions that ended in the middle of a word |
 | **FunClip** | [#298](https://github.com/modelscope/FunClip/pull/298) | Long English captions that were never split when they contained a word like "don't" |
 | **WhisperLiveKit** | [#559](https://github.com/QuentinFuxa/WhisperLiveKit/pull/559) | Words glued together when using the OpenAI API |
+| **ESPnet** | [#7275](https://github.com/espnet/espnet/pull/7275) · [#7274](https://github.com/espnet/espnet/pull/7274) · [#7273](https://github.com/espnet/espnet/pull/7273) | Search methods that crashed on a GPU, speech speed options that were ignored, and a speaker error rate that lost a speaker |
+| **mlx-audio** | [#1406](https://github.com/Neywa-Labs/mlx-audio/pull/1406) | Live transcription results that all reported the start of the recording, so subtitles overlapped |
 | **AudioSeal (Meta)** | [#130](https://github.com/facebookresearch/audioseal/pull/130) | A crash when embedding your own message on a GPU |
 | **SAHI** | [#1655](https://github.com/obss/sahi/pull/1655) · [#1654](https://github.com/obss/sahi/pull/1654) · [#1651](https://github.com/obss/sahi/pull/1651) · [#1646](https://github.com/obss/sahi/pull/1646) | Red and blue swapped for Roboflow Universe models, and command line options that were ignored, crashed or were documented wrongly |
 | **RF-DETR (Roboflow)** | [#1960](https://github.com/roboflow/rf-detr/pull/1960) | A crash on the hidden files macOS leaves next to photos |
+| **Trackers (Roboflow)** | [#702](https://github.com/roboflow/trackers/pull/702) | Empty frames at the start of a video were not counted, so short false detections could get an ID |
+| **OCRmyPDF** | [#1862](https://github.com/ocrmypdf/OCRmyPDF/pull/1862) | Pages with a custom unit size lost most of the scan's resolution |
 | **Unstructured** | [#5050](https://github.com/Unstructured-IO/unstructured/pull/5050) · [#5039](https://github.com/Unstructured-IO/unstructured/pull/5039) | Words that could be joined at page or column breaks in Word files, and elements that lost their source when loaded again from JSON |
 | **RAGFlow** | [#24253](https://github.com/infiniflow/ragflow/pull/24253) | Filters that did not find numbers with seven or more digits |
 | **semantic-router** | [#913](https://github.com/aurelio-labs/semantic-router/pull/913) | Hybrid scores that depended on the length of the query vector, so the wrong route could win |
 | **MoneyPrinterTurbo** | [#2029](https://github.com/harry0703/MoneyPrinterTurbo/pull/2029) · [#2026](https://github.com/harry0703/MoneyPrinterTurbo/pull/2026) | Music settings lost when restoring a task, and length and cost estimates that ignored pauses |
+| **DeepTutor** | [#4019](https://github.com/HKUDS/DeepTutor/pull/4019) | Imported conversations contained messages the learner never typed |
+| **SkillOpt (Microsoft)** | [#611](https://github.com/microsoft/SkillOpt/pull/611) | Nightly runs that could skip or repeat sessions, depending on the time zone |
+| **SurfSense** | [#2572](https://github.com/MODSetter/SurfSense/pull/2572) | Tables in publicly shared documents showed up as raw text |
+| **TrustGraph** | [#1477](https://github.com/trustgraph-ai/trustgraph/pull/1477) | Graph queries that ignored EXISTS conditions inside optional parts |
+| **memsearch** | [#1007](https://github.com/zilliztech/memsearch/pull/1007) | Long paragraphs that were cut mid-line and stored about three times |
 | **vectorbt** | [#1004](https://github.com/polakowo/vectorbt/pull/1004) | Signal statistics that crashed when all columns were in one group |
 | **gymnax** | [#151](https://github.com/RobertTLange/gymnax/pull/151) · [#150](https://github.com/RobertTLange/gymnax/pull/150) | Enemies that froze at harder settings, and a benchmark in which most settings had nothing to learn |
-| **Repo2RLEnv (Hugging Face)** | [#395](https://github.com/huggingface/Repo2RLEnv/pull/395) | Passed tests that were not counted when a project prints live logs |
+| **Repo2RLEnv (Hugging Face)** | [#400](https://github.com/huggingface/Repo2RLEnv/pull/400) · [#395](https://github.com/huggingface/Repo2RLEnv/pull/395) | Django test files that were not recognised, and passed tests that were not counted when a project prints live logs |
+| **OpenRLHF** | [#1532](https://github.com/OpenRLHF/OpenRLHF/pull/1532) | Training losses logged several times too small with dynamic batching |
+| **SpecForge** | [#1432](https://github.com/sgl-project/SpecForge/pull/1432) | Preparing one dataset gave different training data on every run |
+| **karotte** | [#222](https://github.com/preferencemodel/karotte/pull/222) | One malformed tool call ended the whole run |
+| **gym-pybullet-drones** | [#348](https://github.com/learnsyslab/gym-pybullet-drones/pull/348) | An adaptive controller that only worked when the drone faced close to one direction |
+| **Arcade Learning Environment** | [#799](https://github.com/Farama-Foundation/Arcade-Learning-Environment/pull/799) | Two Atari games that moved the wrong way or froze with continuous joystick actions |
+| **Stable-Retro** | [#344](https://github.com/Farama-Foundation/Stable-Retro/pull/344) | Recordings of experimental games that could not be played back on macOS |
 | **MAgent2** | [#154](https://github.com/Farama-Foundation/MAgent2/pull/154) | The global state of one environment wrote actions over the channels for position and health |
 | **MPE2** | [#110](https://github.com/Farama-Foundation/MPE2/pull/110) | Environments that overwrote the caller's actions |
 | **PettingZoo** | [#1633](https://github.com/Farama-Foundation/PettingZoo/pull/1633) | Agents in a multi-agent environment got kill rewards a step late, or never if the episode ended |
@@ -63,10 +84,11 @@ I look for correctness bugs that fail silently: code that returns the wrong answ
 - **Instructor** [#2597](https://github.com/567-labs/instructor/pull/2597): docs lint failures cut from 34 to 18, shipped in 1.17.0
 - **TraceRoot** [#1593](https://github.com/traceroot-ai/traceroot/pull/1593): Anthropic model pricing
 - **Future AGI** [#3975](https://github.com/future-agi/future-agi/pull/3975): guardrails that reported "No PII detected" for text they never scanned
+- **OpenCLIP** [#1347](https://github.com/mlfoundations/open_clip/pull/1347): models published with a custom image size or text length loaded again as a different model
 
 ### In review
 
-117 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [BoTorch](https://github.com/meta-pytorch/botorch/pull/3638), [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk/pull/6694), [BrowserGym](https://github.com/ServiceNow/BrowserGym/pull/454), [LeRobot](https://github.com/huggingface/lerobot/pull/5874), [Newton](https://github.com/newton-physics/newton/pull/6261), [RAGFlow](https://github.com/infiniflow/ragflow/pull/24252), [Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2832), [MuJoCo](https://github.com/google-deepmind/mujoco/pull/4254), [ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/34952), [PyTorch3D](https://github.com/facebookresearch/pytorch3d/pull/2081), [Prefect](https://github.com/PrefectHQ/prefect/pull/24645), [sktime](https://github.com/sktime/sktime/pull/12569), [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/pull/1532), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
+93 more are open with maintainers, including [TorchRL](https://github.com/pytorch/rl/pull/4970), [BoTorch](https://github.com/meta-pytorch/botorch/pull/3638), [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk/pull/6694), [BrowserGym](https://github.com/ServiceNow/BrowserGym/pull/454), [LeRobot](https://github.com/huggingface/lerobot/pull/5874), [Newton](https://github.com/newton-physics/newton/pull/6261), [RAGFlow](https://github.com/infiniflow/ragflow/pull/24252), [Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2832), [MuJoCo](https://github.com/google-deepmind/mujoco/pull/4254), [ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/34952), [PyTorch3D](https://github.com/facebookresearch/pytorch3d/pull/2081), [sktime](https://github.com/sktime/sktime/pull/12569), [Faiss](https://github.com/facebookresearch/faiss/pull/6180), [txtai](https://github.com/neuml/txtai/pull/2181), [pipecat](https://github.com/pipecat-ai/pipecat/pull/7689), [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/598), [any-llm](https://github.com/mozilla-ai/any-llm/pull/1865), [OpenEnv](https://github.com/openenv/OpenEnv/pull/1973), [FiftyOne](https://github.com/voxel51/fiftyone/pull/8817) and [Zitadel](https://github.com/zitadel/zitadel/pull/13149).
 
 ---
 
