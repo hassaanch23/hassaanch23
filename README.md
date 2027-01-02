@@ -10,7 +10,7 @@ I build AI products and agents, reinforcement learning environments for frontier
 
 ## Open Source Contributions
 
-I fix wrong results, crashes, slow code and memory bugs in the tools others build on. Many of these failed silently: they gave the wrong answer without raising an error.
+I fix wrong results, crashes and slow code in the tools others build on. Many of the bugs failed silently: they gave the wrong answer without raising an error.
 
 **93 pull requests merged, out of 209 opened across 134 repositories.** Last counted on 2 January 2027.
 
