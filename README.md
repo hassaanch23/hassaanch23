@@ -2,7 +2,7 @@
 
 ### AI & Full Stack Engineer
 
-I build LLM agents, reinforcement learning environments for frontier models, and full stack products end to end. I also contribute upstream to projects in machine learning, computer vision, speech, RL, AI agents, AI evaluation, observability and data infrastructure, including Ultralytics YOLO, XGBoost, FunASR and Apache DataFusion.
+I build AI products and agents, reinforcement learning environments for frontier models, web platforms and backends, and native iOS apps, end to end. I also contribute upstream to projects in machine learning, computer vision, speech, RL, AI agents, AI evaluation, databases, payments and web backends, including Ultralytics YOLO, XGBoost, FunASR and Apache DataFusion.
 
 ![Profile views](https://komarev.com/ghpvc/?username=hassaanch23&color=blueviolet&style=flat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/imhassaan04) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=flat&logo=vercel)](https://imhassaan04.vercel.app)
 
@@ -10,7 +10,7 @@ I build LLM agents, reinforcement learning environments for frontier models, and
 
 ## Open Source Contributions
 
-I look for correctness bugs that fail silently: code that returns the wrong answer without raising an error.
+I fix wrong results, crashes, slow code and memory bugs in the tools others build on. Many of these failed silently: they gave the wrong answer without raising an error.
 
 **93 pull requests merged, out of 209 opened across 134 repositories.** Last counted on 2 January 2027.
 
@@ -190,4 +190,4 @@ More on the [portfolio](https://imhassaan04.vercel.app/#/work).
 - **GitHub:** https://github.com/hassaanch23
 - **Email:** hassaan.devv@gmail.com
 
-Open to freelance and contract work in AI, backend and full stack development.
+Open to freelance and contract work: AI products and agents, RL environments and evals, web platforms and backends, and native iOS apps.
